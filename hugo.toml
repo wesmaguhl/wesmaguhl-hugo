@@ -97,6 +97,13 @@ period = "24 Avril 2027"
 description = "Magma Tone"
 
 [[params.travels]]
+city = "Chambéry (73)"
+country = "France"
+flag = ""
+period = "6 Mars 2027"
+description = "Brin de Zinc"
+
+[[params.travels]]
 city = "Paris (75)"
 country = "France"
 flag = ""
@@ -106,14 +113,14 @@ description = "Tremplin du Cernunnos Pagan Fest"
 [[params.travels]]
 city = "La Terrasse (38)"
 country = "France"
-flag = ""
+flag = "W"
 period = "14 Novembre 2026"
 description = "Festival le Grow Son"
 
 [[params.travels]]
 city = "Lyon (69)"
 country = "France"
-flag = ""
+flag = "W"
 period = "18 Juillet 2026"
 description = "Rock n'Eat"
 
